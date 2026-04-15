@@ -1,0 +1,15 @@
+{
+  "name": "social-poster",
+  "version": "1.0.0",
+  "description": "自媒体多平台自动发布工具 - AI 生成文案 + 定时发布",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "generate": "node src/generate.js",
+    "publish": "node src/publish.js",
+    "schedule": "node src/schedule.js"
+  },
+  "keywords": ["social-media", "poster", "automation", "ai"],
+  "author": "",
+  "license": "MIT"
+}

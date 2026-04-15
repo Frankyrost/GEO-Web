@@ -1,0 +1,39 @@
+{
+  "accounts": {
+    "xiaohongshu": {
+      "name": "小红书账号",
+      "cookie": "",
+      "xsec_token": "",
+      "description": "请在浏览器登录小红书后获取 Cookie"
+    },
+    "douyin": {
+      "name": "抖音账号",
+      "cookie": "",
+      "description": "请在浏览器登录抖音后获取 Cookie"
+    },
+    "zhihu": {
+      "name": "知乎账号",
+      "cookie": "",
+      "z_c0": "",
+      "description": "请在浏览器登录知乎后获取 Cookie"
+    },
+    "weibo": {
+      "name": "微博账号",
+      "cookie": "",
+      "uid": "",
+      "description": "请在浏览器登录微博后获取 Cookie"
+    },
+    "baidu": {
+      "name": "百度账号",
+      "cookie": "",
+      "BDUSS": "",
+      "description": "请在浏览器登录百度后获取 Cookie"
+    }
+  },
+  "settings": {
+    "apiKey": "sk-e8cb8ad12ff842288a89002bab8ffbc2",
+    "defaultPlatforms": ["xiaohongshu", "zhihu"],
+    "autoGenerate": true,
+    "scheduleInterval": 60000
+  }
+}
